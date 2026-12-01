@@ -1,2 +1,2 @@
-# GRC-security-portfolio
+# GRC-Information Security-Portfolio
 Vial Financial Technologies
