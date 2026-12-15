@@ -13,7 +13,7 @@
 | Classification | Internal (Simulated) |
 | Status | Draft |
 | Prepared By | GRC Analyst |
-| Document Owner | Security & GRC Department |
+| Document Owner | CISO |
 | Approved By | Pending Approval |
 
 ### Revision History
