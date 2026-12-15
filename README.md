@@ -59,9 +59,10 @@ This project simulates the establishment, implementation and evaluation of an In
 
 ## Project Deliverables
 
+
 | Phase | Deliverable | Framework / Reference | Status |
 |---|---|---|---|
-| 01 | Organization Profile & Business Operations | ISO 27001 / NIST CSF | In Progress |
+| 01 | [Organization Profile & Business Operations](01-Organization-Profile/VF-ORG-001_Company_Profile.md) | ISO 27001 / NIST CSF | In Progress |
 | 02 | Organizational Context & Stakeholder Analysis | ISO 27001 – Clause 4 | Planned |
 | 03 | ISMS Scope Document | ISO 27001 – Clause 4.3 | Planned |
 | 04 | Information Security Policy & Governance Structure | ISO 27001 – Clause 5 | Planned |
