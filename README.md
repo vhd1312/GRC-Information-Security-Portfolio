@@ -89,14 +89,21 @@ This project simulates the establishment, implementation and evaluation of an In
 | 26 | Corrective Action & Remediation Plan | ISO 27001 – Clause 10 | Planned |
 | 27 | ISMS Certification Readiness Assessment | ISO 27001:2022 | Planned |
 
-Project Status: Active — Under Development
+**Project Status:** Active — Under Development
 
-Professional Background
+---
+
+## Professional Background
 
 Cybersecurity professional with over 3.5 years of experience in network security, firewall management, change management and audit remediation, with a Master's degree in Cybersecurity.
 
-This portfolio builds upon my technical security experience to demonstrate practical capabilities in information security governance, risk management and compliance.
+This portfolio builds upon my technical security experience to develop and demonstrate practical capabilities in information security governance, risk management and compliance.
 
-Disclaimer
+---
 
-Vial Financial Technologies is a fictional organization created exclusively for educational and professional portfolio development purposes. All organizational information, risk assessments, security documentation and supporting evidence are simulated. This project does not represent an actual organization or a certified ISMS.
+## Disclaimer
+
+> Vial Financial Technologies is a fictional organization created exclusively for educational and professional portfolio development purposes.
+>
+> All organizational information, risk assessments, security documentation and supporting evidence are simulated. This project does not represent an actual organization or a certified ISMS.
+
