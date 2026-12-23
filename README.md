@@ -96,7 +96,7 @@ This project simulates the establishment, implementation and evaluation of an In
 
 ## Professional Background
 
-Cybersecurity professional with over 3.5 years of experience in network security, firewall management, change management and audit remediation, with a Master's degree in Cybersecurity.
+Cybersecurity professional with over 3 years of experience in network security, firewall management, change management and audit remediation, with a Master's degree in Cybersecurity.
 
 This portfolio builds upon my technical security experience to develop and demonstrate practical capabilities in information security governance, risk management and compliance.
 
