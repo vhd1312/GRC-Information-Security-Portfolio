@@ -1,6 +1,6 @@
-# GRC & Information Security Portfolio
+# Simulated ISO/IEC 27001:2022 ISMS
 
-## Vial Financial Technologies
+## Vial Financial Technologies (Fictional Financial Company)
 *Integrated ISMS Implementation, Cybersecurity Risk Management & TPRM*
 
 ---
